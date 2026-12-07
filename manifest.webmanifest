@@ -1,0 +1,23 @@
+{
+  "name": "SmartF V4 QR",
+  "short_name": "SmartF V4",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eaf1f8",
+  "theme_color": "#10243b",
+  "icons": [
+    {
+      "src": "./SmartF-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./SmartF-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
